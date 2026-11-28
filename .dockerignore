@@ -1,0 +1,10 @@
+.git
+.env*
+**/node_modules
+**/dist
+**/.angular
+**/target
+backend/src/main/resources/static
+**/*.p12
+**/*.jks
+!backend/src/main/resources/certs/mysql-truststore.p12
